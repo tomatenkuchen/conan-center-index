@@ -12,4 +12,4 @@ class TestPackageConan(ConanFile):
         self.tool_requires(self.tested_reference_str)
 
     def test(self):
-        self.run("xtensa-esp32s3-elf-gcc --version")
+        self.run("riscv32-esp-elf-gcc --version")
