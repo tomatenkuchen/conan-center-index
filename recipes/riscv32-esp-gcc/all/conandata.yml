@@ -1,0 +1,11 @@
+sources:
+  "15.2.0":
+    "Windows":
+        url:"https://github.com/espressif/crosstool-NG/releases/download/esp-15.2.0_20251204/riscv32-esp-elf-15.2.0_20251204-x86_64-w64-mingw32.zip"
+        sha256:"c61488aa15f49146aae918267110f775a52c3cef3844cbf261f475ef97523c3"
+    "Linux":
+        url:"https://github.com/espressif/crosstool-NG/releases/download/esp-15.2.0_20251204/riscv32-esp-elf-15.2.0_20251204-x86_64-linux-gnu.tar.xz"
+        sha256:"ace5aae6afe98f754947be043d40173e2e22ace57754b11a394b7238eefa01cf"
+    "Macos":
+        url:"https://github.com/espressif/crosstool-NG/releases/download/esp-15.2.0_20251204/riscv32-esp-elf-15.2.0_20251204-x86_64-apple-darwin.tar.xz"
+        sha256:"6d4709eadf4c66aecb51c0ff9c7b068eefa6ecec37aa7817f172c9f735318e73"
