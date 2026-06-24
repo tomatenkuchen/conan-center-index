@@ -2,10 +2,20 @@ sources:
   "15.2.0":
     "Windows":
         url: "https://github.com/espressif/crosstool-NG/releases/download/esp-15.2.0_20251204/xtensa-esp-elf-15.2.0_20251204-x86_64-w64-mingw32.zip"
-        sha256: efa1e337b5f64239674bf755b767969cbba7f4e66fe7c6ab8d19b650f56012a9""
+        sha256: "efa1e337b5f64239674bf755b767969cbba7f4e66fe7c6ab8d19b650f56012a9"
     "Linux":
         url: "https://github.com/espressif/crosstool-NG/releases/download/esp-15.2.0_20251204/xtensa-esp-elf-15.2.0_20251204-x86_64-linux-gnu.tar.xz"
         sha256: "3d50f5cd5f173acfd524e07c1cd69bc99585731a415ca2e5bce879997fe602b8"
     "Macos":
         url: "https://github.com/espressif/crosstool-NG/releases/download/esp-15.2.0_20251204/xtensa-esp-elf-15.2.0_20251204-x86_64-apple-darwin.tar.xz"
-        sha256: 96da1fcf01e2ac89819d1e336ca9e27762c35ea120627b89de8fd482f42c54f8""
+        sha256: "96da1fcf01e2ac89819d1e336ca9e27762c35ea120627b89de8fd482f42c54f8"
+  "16.1.0":
+    "Windows":
+        url: "https://github.com/espressif/crosstool-NG/releases/download/esp-16.1.0_20260609/xtensa-esp-elf-16.1.0_20260609-x86_64-w64-mingw32.zip"
+        sha256: "cb59cbfe7f8ce35700dc407e4ce17af95576cc11285e024caea8a2bd6e590da9"
+    "Linux":
+        url: "https://github.com/espressif/crosstool-NG/releases/download/esp-16.1.0_20260609/xtensa-esp-elf-16.1.0_20260609-x86_64-linux-gnu.tar.xz"
+        sha256: "f708752ebb35cab21f184b2574114ed1187619db0edb8a4ba913c06ca2fa675e"
+    "Macos":
+        url: "https://github.com/espressif/crosstool-NG/releases/download/esp-16.1.0_20260609/xtensa-esp-elf-16.1.0_20260609-x86_64-apple-darwin.tar.xz"
+        sha256: "c79d365223cec0e876fe0b25970a155ba9cddc2ee4130173944efe0ce1370d89"
